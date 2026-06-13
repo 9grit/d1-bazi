@@ -1,0 +1,27 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "d1-bazi",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-03-03",
+    "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "bazi",
+          "database_id": "f2f867fd-3e40-451f-ad04-76bfad5260b1"
+        }
+    ],
+    "secrets_store_secrets": [
+        {
+            "store_id": "67571fee1d1c4bda8c5dad9fd9e18328",
+            "binding": "SECRET",
+            "secret_name": "bazi"
+        }
+    ],
+	"observability": {
+		"enabled": true
+	}
+}
